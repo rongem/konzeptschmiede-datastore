@@ -21,4 +21,4 @@ Es dient als Testdatenbestand für die Entwicklung und deckt die wichtigsten Mod
 
 Das Format ist in `docs/MODELL.md` des Anwendungs-Repositorys beschrieben.
 
-Die Formatvorlage `templates/vorlage.docx` fehlt noch; ohne sie verwendet Pandoc seine Standardvorlage.
+Die Formatvorlage `templates/vorlage.docx` entspricht der Standard-Formatvorlage der Vorlage.
