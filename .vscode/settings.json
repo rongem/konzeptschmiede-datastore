@@ -1,0 +1,45 @@
+{
+  "yaml.schemas": {
+    "https://gitlab.opencode.de/OC000115352169/konzeptschmiede/-/raw/main/schemas/konzeptschmiede.schema.json": [
+      "konzeptschmiede.yaml"
+    ],
+    "https://gitlab.opencode.de/OC000115352169/konzeptschmiede/-/raw/main/schemas/status.schema.json": [
+      "catalogs/status.yaml"
+    ],
+    "https://gitlab.opencode.de/OC000115352169/konzeptschmiede/-/raw/main/schemas/catalog.schema.json": [
+      "catalogs/service-classes.yaml",
+      "catalogs/service-types.yaml",
+      "catalogs/delivery-types.yaml",
+      "catalogs/service-levels.yaml",
+      "catalogs/incident-classes.yaml",
+      "catalogs/regulation-types.yaml",
+      "catalogs/backup-methods.yaml",
+      "catalogs/monitoring-aspects.yaml"
+    ],
+    "https://gitlab.opencode.de/OC000115352169/konzeptschmiede/-/raw/main/schemas/org-unit.schema.json": [
+      "org-units/*/org-unit.yaml"
+    ],
+    "https://gitlab.opencode.de/OC000115352169/konzeptschmiede/-/raw/main/schemas/role.schema.json": [
+      "roles/*/role.yaml"
+    ],
+    "https://gitlab.opencode.de/OC000115352169/konzeptschmiede/-/raw/main/schemas/regulation.schema.json": [
+      "regulations/*/regulation.yaml"
+    ],
+    "https://gitlab.opencode.de/OC000115352169/konzeptschmiede/-/raw/main/schemas/service.schema.json": [
+      "services/*/service.yaml"
+    ],
+    "https://gitlab.opencode.de/OC000115352169/konzeptschmiede/-/raw/main/schemas/template.schema.json": [
+      "service-templates/*/template.yaml"
+    ],
+    "https://gitlab.opencode.de/OC000115352169/konzeptschmiede/-/raw/main/schemas/workflow.schema.json": [
+      "services/*/workflows/*.yaml",
+      "service-templates/*/workflows/*.yaml"
+    ],
+    "https://gitlab.opencode.de/OC000115352169/konzeptschmiede/-/raw/main/schemas/redirects.schema.json": [
+      "redirects.yaml"
+    ],
+    "https://gitlab.opencode.de/OC000115352169/konzeptschmiede/-/raw/main/schemas/archimate.schema.json": [
+      "archimate.yaml"
+    ]
+  }
+}

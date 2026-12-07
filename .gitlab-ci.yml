@@ -5,3 +5,7 @@
 # Details und Anpassung: Kommentar am Anfang der eingebundenen Datei.
 include:
   - remote: 'https://gitlab.opencode.de/OC000115352169/konzeptschmiede/-/raw/main/ci-templates/gitlab/konzeptschmiede.yml'
+
+# Das Beispielmodell ist fiktiv und öffentlich; die Leseansicht wird daher zu jedem Tag veröffentlicht.
+variables:
+  KONZEPTSCHMIEDE_PAGES: 'true'
