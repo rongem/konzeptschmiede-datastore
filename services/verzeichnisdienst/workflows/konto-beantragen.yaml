@@ -1,0 +1,18 @@
+id: nec3dskj
+name: Benutzerkonto beantragen
+trigger:
+  type: event
+  event: Bedarf an einem neuen Benutzer- oder Dienstkonto
+steps:
+  - name: Konto beantragen
+    roles:
+      servicebenutzer: D
+      ad-administration: I
+  - name: Konto anlegen
+    roles:
+      ad-administration: D
+      servicebenutzer: M
+  - name: Zugang übergeben
+    roles:
+      servicebenutzer: D
+      "global:service-desk": I

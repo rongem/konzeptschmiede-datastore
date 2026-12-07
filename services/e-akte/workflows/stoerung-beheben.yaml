@@ -1,0 +1,22 @@
+id: 3a6dws0b
+name: Störung beheben
+trigger:
+  type: event
+  event: Störungsmeldung über den Service Desk oder die Überwachung
+steps:
+  - name: Störung aufnehmen und klassifizieren
+    roles:
+      "global:service-desk": D
+      anwenderbetreuung: I
+  - name: Störung eingrenzen
+    roles:
+      anwenderbetreuung: D
+      fachadministration: M
+  - name: Störung beheben
+    roles:
+      fachadministration: D
+      service-owner: I
+  - name: Behebung bestätigen
+    roles:
+      anwenderbetreuung: D
+      "global:service-desk": I

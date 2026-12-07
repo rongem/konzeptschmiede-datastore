@@ -1,0 +1,12 @@
+id: 2h628t4s
+name: Basisdienst
+roles:
+  service-owner:
+    name: Verfahrensverantwortliche
+    description: Verantwortet den Service fachlich und organisatorisch, einschließlich dieses Betriebskonzepts.
+    url: https://intranet.example.org/geschaeftsanweisung-it/rollen#verfahrensverantwortliche
+class: basisdienst
+type: infrastruktur
+delivery: intern
+regulations: [bsi-grundschutz, ga-it]
+required: [description.md]

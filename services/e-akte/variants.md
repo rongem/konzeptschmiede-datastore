@@ -1,0 +1,2 @@
+- **Standard**: Aktenführung für alle Organisationseinheiten.
+- **Verschlusssachen**: getrennter Mandant mit eingeschränktem Personenkreis; zusätzliche Anforderungen siehe Sicherheitskonzept.

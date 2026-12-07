@@ -1,0 +1,18 @@
+id: dge9q5fr
+name: Monatliche Sicherheitsupdates einspielen
+trigger:
+  type: scheduled
+  interval: P1M
+  lead: P1W
+steps:
+  - name: Updates auf Testsystemen prüfen
+    roles:
+      serveradministration: D
+  - name: Updates einspielen
+    roles:
+      serveradministration: D
+      servicebenutzer: I
+      "global:service-desk": I
+  - name: Funktion der Anwendungen prüfen
+    roles:
+      servicebenutzer: D

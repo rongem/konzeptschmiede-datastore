@@ -1,0 +1,16 @@
+id: sm2cn4d0
+name: Wiederherstellung testen
+trigger:
+  type: scheduled
+  interval: P6M
+  lead: P2W
+steps:
+  - name: Testwiederherstellung durchführen
+    roles:
+      sicherungsadministration: D
+      servicebenutzer: M
+  - name: Testergebnis dokumentieren und abnehmen
+    roles:
+      sicherungsadministration: D
+      service-owner: E
+      servicebenutzer: I

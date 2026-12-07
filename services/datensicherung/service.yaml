@@ -1,0 +1,17 @@
+id: bn59vpvm
+name: Zentrale Datensicherung
+status: in-betrieb
+template: basisdienst
+serviceLevel: a
+
+roles:
+  service-owner:
+    staffedBy: it-basisdienste
+  sicherungsadministration:
+    name: Sicherungsadministration
+    staffedBy: it-basisdienste
+    training: |
+      Herstellerschulung zur eingesetzten Sicherungssoftware.
+  servicebenutzer:
+    name: Servicebenutzer
+    placeholder: true

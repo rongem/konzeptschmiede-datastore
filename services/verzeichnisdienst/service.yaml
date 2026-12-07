@@ -1,0 +1,25 @@
+id: hcghr278
+name: Verzeichnisdienst
+status: in-betrieb
+template: basisdienst
+serviceLevel: a
+serviceLevelJustification: |
+  Der Verzeichnisdienst wird auf mindestens vier Domänencontrollern in zwei Rechenzentren betrieben.
+  Der Ausfall einzelner Server der Windows-Serverplattform beeinträchtigt ihn daher nicht.
+
+roles:
+  service-owner:
+    staffedBy: it-basisdienste
+  ad-administration:
+    name: Verzeichnisdienst-Administration
+    staffedBy: it-basisdienste
+  servicebenutzer:
+    name: Servicebenutzer
+    placeholder: true
+
+uses:
+  - service: windows-serverplattform
+    bind:
+      servicebenutzer: ad-administration
+
+glossary: [gruppenrichtlinie]

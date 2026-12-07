@@ -1,0 +1,1 @@
+Die Windows-Serverplattform stellt virtuelle Windows-Server in einer standardisierten, gehärteten Grundkonfiguration bereit. Betriebssystem und Grundkonfiguration verantwortet die Serveradministration; Anwendungen auf dem Server verantwortet der nutzende Service.

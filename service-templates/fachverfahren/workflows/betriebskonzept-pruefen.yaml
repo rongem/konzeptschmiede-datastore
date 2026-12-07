@@ -1,0 +1,16 @@
+id: 8ghzxd0n
+name: Betriebskonzept prüfen
+trigger:
+  type: scheduled
+  interval: P1Y
+  lead: P4W
+steps:
+  - name: Betriebskonzept auf Aktualität prüfen
+    roles:
+      service-owner: D
+      anwenderbetreuung: M
+  - name: Änderungen veranlassen und freigeben
+    roles:
+      service-owner: D
+      anwenderbetreuung: I
+      "global:service-desk": I

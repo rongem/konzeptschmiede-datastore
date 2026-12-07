@@ -1,0 +1,19 @@
+id: prwh76ba
+name: Update einspielen
+trigger:
+  type: event
+  event: Neue Version oder Sicherheitsupdate des Herstellers
+steps:
+  - name: Update bewerten
+    roles:
+      fachadministration: D
+      service-owner: E
+  - name: Update testen
+    roles:
+      fachadministration: D
+      anwenderbetreuung: M
+  - name: Update einspielen
+    roles:
+      fachadministration: D
+      anwenderbetreuung: I
+      "global:service-desk": I

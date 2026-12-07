@@ -1,0 +1,19 @@
+id: 37yqw467
+name: Überwachung einrichten
+trigger:
+  type: event
+  event: Neuer oder geänderter Service
+steps:
+  - name: Überwachung beantragen
+    roles:
+      servicebenutzer: D
+      operating: I
+  - name: Überwachung einrichten
+    roles:
+      operating: D
+      servicebenutzer: M
+  - name: Meldewege testen
+    roles:
+      operating: D
+      servicebenutzer: M
+      "global:service-desk": I

@@ -1,0 +1,10 @@
+- key: verfuegbarkeit
+  name: Verfügbarkeit
+- key: kapazitaet
+  name: Kapazität
+- key: leistung
+  name: Leistung
+- key: sicherheitsereignisse
+  name: Sicherheitsereignisse
+- key: laufzeiten
+  name: Laufzeiten (Zertifikate, Lizenzen)

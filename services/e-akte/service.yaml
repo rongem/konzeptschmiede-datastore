@@ -1,0 +1,98 @@
+id: rydxgsm6
+name: Elektronische Akte (E-Akte)
+status: in-betrieb
+template: fachverfahren
+# keine Angabe zu serviceLevel: geerbt wird die niedrigste Klasse der genutzten Services
+
+roles:
+  service-owner:
+    staffedBy: zentrale-dienste
+  anwenderbetreuung:
+    staffedBy: kompetenzzentrum-e-akte
+  fachadministration:
+    name: Fachadministration E-Akte
+    staffedBy: kompetenzzentrum-e-akte
+    training: |
+      Administratorschulung des Herstellers; Auffrischung zu jeder neuen Hauptversion.
+  rufbereitschaft:
+    name: Rufbereitschaft E-Akte
+    staffedBy: it-betrieb
+
+uses:
+  - service: windows-serverplattform
+    bind:
+      servicebenutzer: fachadministration
+  - service: verzeichnisdienst
+    bind:
+      servicebenutzer: anwenderbetreuung
+  - service: datensicherung
+    bind:
+      servicebenutzer: fachadministration
+  - service: ueberwachung
+    bind:
+      servicebenutzer: fachadministration
+
+glossary: [e-akte]
+
+incidents:
+  - symptom: Einzelne Benutzer können keine Akten öffnen
+    class: "1"
+    role: anwenderbetreuung
+  - symptom: Ablage und Suche sind für alle Benutzer deutlich verlangsamt
+    class: "2"
+    role: fachadministration
+  - symptom: Die E-Akte ist für alle Benutzer nicht erreichbar
+    class: "3"
+    role: fachadministration
+
+onCall:
+  fromClass: "3"
+  role: rufbereitschaft
+
+backup:
+  - name: Fachdatenbank
+    scope: Metadaten aller Akten, Vorgänge und Dokumente einschließlich Protokolle
+    method: vollsicherung
+    interval: P1D
+    retention: P90D
+    role: fachadministration
+    via: datensicherung
+  - name: Dokumentenspeicher
+    scope: Inhalte aller abgelegten Dokumente
+    method: inkrementell
+    interval: P1D
+    retention: P10Y
+    role: fachadministration
+    via: datensicherung
+
+monitoring:
+  - name: Erreichbarkeit der Anmeldeseite
+    aspect: verfuegbarkeit
+    criterion: keine Antwort oder Antwortzeit über 5 Sekunden
+    incidentClass: "3"
+    role: rufbereitschaft
+    via: ueberwachung
+  - name: Belegung des Dokumentenspeichers
+    aspect: kapazitaet
+    criterion: Belegung über 85 Prozent
+    incidentClass: "2"
+    role: fachadministration
+    via: ueberwachung
+  - name: Laufzeit der Serverzertifikate
+    aspect: laufzeiten
+    criterion: Restlaufzeit unter 30 Tagen
+    incidentClass: "1"
+    role: fachadministration
+    via: ueberwachung
+
+attachments:
+  - name: Sicherheitskonzept E-Akte nach BSI IT-Grundschutz
+    url: https://dms.example.org/e-akte/sicherheitskonzept
+  - name: Datensicherungskonzept E-Akte
+    url: https://dms.example.org/e-akte/datensicherungskonzept
+  - name: Technisches Konzept des Herstellers
+    url: https://dms.example.org/e-akte/technisches-konzept
+
+archimate:
+  model: id-4f2c9a71-model-beispiel
+  element: id-8b31d0e5-e-akte

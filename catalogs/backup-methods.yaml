@@ -1,0 +1,8 @@
+- key: vollsicherung
+  name: Vollsicherung
+- key: inkrementell
+  name: Inkrementelle Sicherung
+- key: snapshot
+  name: Snapshot
+- key: export
+  name: Export

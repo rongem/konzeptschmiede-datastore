@@ -1,0 +1,9 @@
+- key: "3"
+  name: Fehlerklasse 3 – kritisch
+  description: Der Service ist für alle Benutzer nicht nutzbar.
+- key: "2"
+  name: Fehlerklasse 2 – erheblich
+  description: Der Service ist für eine Gruppe von Benutzern oder in wesentlichen Funktionen eingeschränkt.
+- key: "1"
+  name: Fehlerklasse 1 – gering
+  description: Einzelne Benutzer oder Nebenfunktionen sind betroffen.

@@ -1,0 +1,8 @@
+# Zentrale Vorgaben: Änderungen nur mit Zustimmung der zentralen Stelle
+/catalogs/           @beispiel-gruppe/zentrale-stelle
+/service-templates/  @beispiel-gruppe/zentrale-stelle
+/roles/              @beispiel-gruppe/zentrale-stelle
+/regulations/        @beispiel-gruppe/zentrale-stelle
+
+# Services: Zustimmung der jeweiligen Verfahrensverantwortlichen
+/services/e-akte/    @beispiel-gruppe/zentrale-dienste

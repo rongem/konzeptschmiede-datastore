@@ -1,0 +1,12 @@
+- key: entwurf
+  name: Entwurf
+  draft: true
+- key: geplant
+  name: Geplant
+- key: in-betrieb
+  name: In Betrieb
+- key: auslaufend
+  name: Auslaufend
+- key: eingestellt
+  name: Eingestellt
+  retired: true

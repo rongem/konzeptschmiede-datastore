@@ -1,0 +1,21 @@
+id: rtxgn6f5
+name: Server bereitstellen
+trigger:
+  type: event
+  event: Bedarf eines nutzenden Service an einem neuen Server
+steps:
+  - name: Server beantragen
+    roles:
+      servicebenutzer: D
+      serveradministration: I
+  - name: Antrag prüfen
+    roles:
+      serveradministration: D
+      service-owner: E
+  - name: Server installieren und in Datensicherung und Überwachung aufnehmen
+    roles:
+      serveradministration: D
+  - name: Server abnehmen
+    roles:
+      servicebenutzer: D
+      serveradministration: M

@@ -1,0 +1,15 @@
+id: ghzdndpw
+name: Zertifikate der Domänencontroller erneuern
+trigger:
+  type: scheduled
+  interval: P1Y
+  lead: P6W
+steps:
+  - name: Zertifikate beantragen
+    roles:
+      ad-administration: D
+      service-owner: E
+  - name: Zertifikate einspielen
+    roles:
+      ad-administration: D
+      servicebenutzer: I

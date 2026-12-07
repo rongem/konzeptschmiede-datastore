@@ -1,0 +1,15 @@
+id: kghvjt53
+name: Zentrale Überwachung
+status: in-betrieb
+template: basisdienst
+serviceLevel: a
+
+roles:
+  service-owner:
+    staffedBy: it-betrieb
+  operating:
+    name: Operating
+    staffedBy: it-betrieb
+  servicebenutzer:
+    name: Servicebenutzer
+    placeholder: true

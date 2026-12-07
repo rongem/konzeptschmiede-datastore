@@ -1,0 +1,19 @@
+id: kkh4d60q
+name: Fachverfahren
+roles:
+  service-owner:
+    name: Verfahrensverantwortliche
+    description: Verantwortet das Fachverfahren fachlich und organisatorisch, einschließlich dieses Betriebskonzepts und der Haushaltsmittel.
+    url: https://intranet.example.org/geschaeftsanweisung-it/rollen#verfahrensverantwortliche
+  anwenderbetreuung:
+    name: Anwenderbetreuung
+    description: Erste fachliche Anlaufstelle für die Anwenderinnen und Anwender des Fachverfahrens.
+    url: https://intranet.example.org/geschaeftsanweisung-it/rollen#anwenderbetreuung
+    training: |
+      Schulung zum Fachverfahren beim Hersteller vor Inbetriebnahme, danach zu jeder neuen Hauptversion.
+class: fachverfahren
+type: anwendung
+delivery: intern
+regulations: [bdsg, bsi-grundschutz, ga-it]
+glossary: [dsgvo]
+required: [description.md, security.md]

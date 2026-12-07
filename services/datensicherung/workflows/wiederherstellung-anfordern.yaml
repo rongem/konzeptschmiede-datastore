@@ -1,0 +1,18 @@
+id: wgc52ry8
+name: Wiederherstellung anfordern
+trigger:
+  type: event
+  event: Datenverlust oder fehlerhafte Daten in einem nutzenden Service
+steps:
+  - name: Wiederherstellung beantragen
+    roles:
+      servicebenutzer: D
+      sicherungsadministration: I
+  - name: Daten wiederherstellen
+    roles:
+      sicherungsadministration: D
+      servicebenutzer: M
+  - name: Wiederhergestellte Daten prüfen
+    roles:
+      servicebenutzer: D
+      sicherungsadministration: I

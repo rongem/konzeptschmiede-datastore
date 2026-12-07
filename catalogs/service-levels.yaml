@@ -1,0 +1,12 @@
+- key: a
+  name: Klasse A – hochverfügbar
+  description: Betriebszeit 24×7, Wiederherstellung innerhalb von 4 Stunden, Rufbereitschaft.
+  url: https://intranet.example.org/service-level/klasse-a
+- key: b
+  name: Klasse B – Standard
+  description: Betriebszeit Mo–Fr 7–19 Uhr, Wiederherstellung am nächsten Arbeitstag, Rufbereitschaft nur bei Fehlerklasse 3.
+  url: https://intranet.example.org/service-level/klasse-b
+- key: c
+  name: Klasse C – Basis
+  description: Betriebszeit Mo–Fr 8–16 Uhr, Wiederherstellung innerhalb von 3 Arbeitstagen.
+  url: https://intranet.example.org/service-level/klasse-c

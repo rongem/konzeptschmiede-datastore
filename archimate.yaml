@@ -1,0 +1,5 @@
+elements:
+  ApplicationService: { template: fachverfahren }
+  TechnologyService:  { template: basisdienst }
+relationships:
+  Serving: uses

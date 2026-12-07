@@ -1,0 +1,23 @@
+id: 27a50n6d
+name: Windows-Serverplattform
+status: in-betrieb
+template: basisdienst
+serviceLevel: b
+
+roles:
+  service-owner:
+    staffedBy: it-basisdienste
+  serveradministration:
+    name: Serveradministration
+    staffedBy: it-basisdienste
+  servicebenutzer:
+    name: Servicebenutzer
+    placeholder: true
+
+uses:
+  - service: datensicherung
+    bind:
+      servicebenutzer: serveradministration
+  - service: ueberwachung
+    bind:
+      servicebenutzer: serveradministration

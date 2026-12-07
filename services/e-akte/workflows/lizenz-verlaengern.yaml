@@ -1,0 +1,18 @@
+id: s8jpan6y
+name: Lizenzen verlängern
+trigger:
+  type: scheduled
+  date: "--12-31"
+  lead: P8W
+steps:
+  - name: Lizenzbedarf ermitteln
+    roles:
+      fachadministration: D
+      service-owner: M
+  - name: Verlängerung beauftragen
+    roles:
+      service-owner: D
+  - name: Lizenzen einspielen
+    roles:
+      fachadministration: D
+      anwenderbetreuung: I
