@@ -1,0 +1,7 @@
+# Prüfung und Dokumenterzeugung durch die Konzeptschmiede:
+# - jeder Merge Request und der Hauptbranch werden geprüft,
+# - zu jedem Tag (freigegebener Stand) werden die Word-Dokumente erzeugt
+#   und als Artefakt der Pipeline abgelegt.
+# Details und Anpassung: Kommentar am Anfang der eingebundenen Datei.
+include:
+  - remote: 'https://gitlab.opencode.de/OC000115352169/konzeptschmiede/-/raw/main/ci-templates/gitlab/konzeptschmiede.yml'
