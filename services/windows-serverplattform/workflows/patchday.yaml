@@ -8,11 +8,13 @@ steps:
   - name: Updates auf Testsystemen prüfen
     roles:
       serveradministration: D
+    instructions: https://intranet.example.org/betriebsdoku/windows/updates-testen
   - name: Updates einspielen
     roles:
       serveradministration: D
       servicebenutzer: I
       "global:service-desk": I
+    instructions: https://intranet.example.org/betriebsdoku/windows/updates-einspielen
   - name: Funktion der Anwendungen prüfen
     roles:
       servicebenutzer: D

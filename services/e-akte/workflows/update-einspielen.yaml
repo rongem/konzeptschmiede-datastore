@@ -3,6 +3,7 @@ name: Update einspielen
 trigger:
   type: event
   event: Neue Version oder Sicherheitsupdate des Herstellers
+instructions: https://intranet.example.org/betriebsdoku/e-akte/update
 steps:
   - name: Update bewerten
     roles:
