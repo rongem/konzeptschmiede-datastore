@@ -6,6 +6,7 @@
 include:
   - remote: 'https://gitlab.opencode.de/OC000115352169/konzeptschmiede/-/raw/main/ci-templates/gitlab/konzeptschmiede.yml'
 
-# Das Beispielmodell ist fiktiv und öffentlich; die Leseansicht wird daher zu jedem Tag veröffentlicht.
+# Das Beispielmodell ist fiktiv; die Leseansicht wird zu jedem Tag veröffentlicht, um GitLab Pages
+# zu erproben. Hinweis: Pages kann auch dann öffentlich erreichbar sein, wenn das Repository es nicht ist.
 variables:
   KONZEPTSCHMIEDE_PAGES: 'true'
