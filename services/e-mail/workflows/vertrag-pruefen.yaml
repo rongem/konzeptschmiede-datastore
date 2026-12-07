@@ -1,0 +1,14 @@
+id: m4qecz2n
+name: Dienstleistungsvertrag überprüfen
+trigger:
+  type: scheduled
+  interval: P1Y
+  lead: P3M
+steps:
+  - name: Leistungsberichte des Dienstleisters auswerten
+    roles:
+      service-owner: D
+  - name: Anpassungsbedarf mit dem Dienstleister abstimmen
+    roles:
+      service-owner: D
+      dienstleister: M

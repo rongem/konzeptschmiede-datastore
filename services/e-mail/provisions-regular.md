@@ -1,0 +1,2 @@
+- Meldung ausscheidender Beschäftigter, damit Postfächer fristgerecht gesperrt werden
+- jährliche Überprüfung der Funktionspostfächer und ihrer Berechtigungen

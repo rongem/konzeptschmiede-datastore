@@ -17,6 +17,8 @@ Es dient als Testdatenbestand für die Entwicklung und deckt die wichtigsten Mod
 | Terminaufgaben mit Intervall bzw. Termin | `patchday`, `lizenz-verlaengern` |
 | Fehlerklassen, Rufbereitschaft, Datensicherung, Überwachung, Anlagen | `services/e-akte/service.yaml` |
 | Weiterleitung eines umbenannten Kurznamens | `redirects.yaml` |
+| Stellvertreter-Service für einen ausgelagerten Service | `services/e-mail` (Erbringungsart extern, Organisationseinheit `it-dienstleister`, nur Schnittstellen-Abläufe) |
+| Links auf Arbeitsanweisungen | `instructions` in `update-einspielen` (Ablauf) und `patchday` (Schritte) |
 | ArchiMate-Verknüpfung | `archimate.yaml`, Feld `archimate` der E-Akte |
 
 Das Format ist in `docs/MODELL.md` des Anwendungs-Repositorys beschrieben.

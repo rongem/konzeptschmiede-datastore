@@ -1,0 +1,1 @@
+Postfächer, Funktionspostfächer und Absenderadressen für Fachverfahren werden über das Ticketsystem beim IT-Service-Desk beantragt. Die Verfahrensverantwortliche gibt den Auftrag an den Dienstleister weiter.

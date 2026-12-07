@@ -1,0 +1,32 @@
+id: q3epeyrd
+name: E-Mail
+status: in-betrieb
+template: basisdienst
+# Stellvertreter-Service: Der Service wird von einem externen Dienstleister erbracht.
+# Beschrieben wird nur die Schnittstelle; interne Abläufe und genutzte Services
+# des Dienstleisters sind nicht bekannt und werden nicht modelliert.
+delivery: extern
+serviceLevel: b          # laut Dienstleistungsvertrag
+
+roles:
+  service-owner:
+    name: Verfahrensverantwortliche E-Mail (Vertragsmanagement)
+    staffedBy: it-basisdienste
+  dienstleister:
+    name: Betrieb durch den Dienstleister
+    staffedBy: it-dienstleister
+  servicebenutzer:
+    name: Servicebenutzer
+    placeholder: true
+
+incidents:
+  - symptom: Einzelne Benutzer können keine E-Mails senden oder empfangen
+    class: "1"
+    role: dienstleister
+  - symptom: E-Mail ist für alle Benutzer nicht verfügbar
+    class: "3"
+    role: dienstleister
+
+attachments:
+  - name: Dienstleistungsvertrag E-Mail mit Leistungsbeschreibung
+    url: https://dms.example.org/vertraege/e-mail

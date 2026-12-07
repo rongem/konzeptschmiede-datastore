@@ -31,6 +31,9 @@ uses:
   - service: ueberwachung
     bind:
       servicebenutzer: fachadministration
+  - service: e-mail
+    bind:
+      servicebenutzer: fachadministration
 
 glossary: [e-akte]
 

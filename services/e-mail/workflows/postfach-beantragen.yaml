@@ -1,0 +1,21 @@
+id: tesrhgnv
+name: Postfach oder Absenderadresse beantragen
+trigger:
+  type: event
+  event: Bedarf an einem Postfach, Funktionspostfach oder einer Absenderadresse für ein Fachverfahren
+steps:
+  - name: Bedarf beantragen
+    roles:
+      servicebenutzer: D
+      "global:service-desk": I
+  - name: Auftrag an den Dienstleister erteilen
+    roles:
+      service-owner: D
+  - name: Postfach einrichten
+    roles:
+      dienstleister: D
+      service-owner: I
+  - name: Zugang übergeben
+    roles:
+      "global:service-desk": D
+      servicebenutzer: I

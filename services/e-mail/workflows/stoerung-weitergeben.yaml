@@ -1,0 +1,20 @@
+id: jw34qqdh
+name: Störung an den Dienstleister weitergeben
+trigger:
+  type: event
+  event: Störungsmeldung zu E-Mail
+steps:
+  - name: Störung aufnehmen und an den Dienstleister weitergeben
+    roles:
+      "global:service-desk": D
+  - name: Störung beheben
+    roles:
+      dienstleister: D
+      "global:service-desk": I
+  - name: Behebung bestätigen
+    roles:
+      servicebenutzer: D
+      "global:service-desk": I
+  - name: Einhaltung der Service-Level-Klasse bewerten
+    roles:
+      service-owner: D
