@@ -23,3 +23,11 @@ uses:
       servicebenutzer: ad-administration
 
 glossary: [gruppenrichtlinie]
+backup:
+  - name: asfasfasf
+    scope: assadfsfd
+    method: vollsicherung
+    interval: P1M
+    retention: P1M
+    role: service-owner
+    via: windows-serverplattform
