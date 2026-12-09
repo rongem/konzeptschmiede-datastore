@@ -1,0 +1,14 @@
+id: mxyq6k0w
+name: Betriebskonzept prüfen
+trigger:
+  type: scheduled
+  interval: P1Y
+  lead: P4W
+steps:
+  - name: Betriebskonzept auf Aktualität prüfen
+    roles:
+      service-owner: D
+  - name: Änderungen veranlassen und freigeben
+    roles:
+      service-owner: D
+      "global:service-desk": I
